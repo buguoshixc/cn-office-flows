@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cn-office-flows",
+  "displayName": "CN Office Flows",
+  "version": "1.0.0",
+  "description": "Standardized Chinese office workflows for GB/T 9704 official doc formatting, clause-level contract diffing, and weekly report plus Excel expense automation.",
+  "author": "CN Office Flows Contributors",
+  "homepage": "https://github.com/buguoshixc/cn-office-flows",
+  "repository": "https://github.com/buguoshixc/cn-office-flows",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我把这份通知按 GB/T 9704 检查版式合规性，并导出排版后的 docx。",
+    "对比这两版合同的实质条款差异，标出金额、付款节点与违约责任的变化。",
+    "把这周的零散工作记录整理成周报，并生成带 SUM 公式的报销明细表。"
+  ]
+}

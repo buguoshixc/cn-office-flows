@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">CN Office Flows</title>
+  <desc id="logoDesc">An indigo-outlined official document card with a red title rule, body flow lines and a data table, plus a vermilion Chinese seal badge bearing a geometric 文 mark.</desc>
+
+  <!-- 公文卡片：柔和亮底 + 靛蓝描边，深浅背景下均由填充或描边承担轮廓 -->
+  <rect x="14" y="14" width="80" height="88" rx="10" fill="#F4F6FF" stroke="#3730A3" stroke-width="3"/>
+
+  <!-- 标题红线 -->
+  <rect x="25" y="25" width="40" height="5" rx="2.5" fill="#C2352B"/>
+  <rect x="25" y="34" width="24" height="3.6" rx="1.8" fill="#C2352B" opacity="0.62"/>
+
+  <!-- 正文流线 -->
+  <rect x="25" y="46" width="50" height="3.6" rx="1.8" fill="#4338CA" opacity="0.88"/>
+  <rect x="25" y="53.5" width="58" height="3.6" rx="1.8" fill="#4338CA" opacity="0.66"/>
+  <rect x="25" y="61" width="34" height="3.6" rx="1.8" fill="#4338CA" opacity="0.5"/>
+
+  <!-- 数据表格 + 勾选 -->
+  <rect x="25" y="69" width="46" height="25" rx="3.5" fill="#FFFFFF" fill-opacity="0.82" stroke="#4338CA" stroke-width="2"/>
+  <path d="M25 79.5H71" stroke="#4338CA" stroke-width="2"/>
+  <path d="M43 79.5V94" stroke="#4338CA" stroke-width="2"/>
+  <path d="M27 79.5V73.5A2.5 2.5 0 0 1 29.5 71H66.5A2.5 2.5 0 0 1 69 73.5V79.5Z" fill="#4338CA" opacity="0.16"/>
+  <rect x="31.5" y="83.5" width="6" height="6" rx="1.5" fill="#4338CA" opacity="0.34"/>
+  <path d="M51.7 86.6L55.2 90.1L62.2 83.1" stroke="#4338CA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 朱红方形圆角印章 -->
+  <rect x="78" y="76" width="36" height="36" rx="8" fill="#C2352B" stroke="#FFF7F3" stroke-width="2.5"/>
+  <rect x="82" y="80" width="28" height="28" rx="4.5" stroke="#FFE7E1" stroke-width="1.4" opacity="0.55"/>
+
+  <!-- 几何「文」字路径，不依赖系统字体 -->
+  <path d="M96 85.2V89.8" stroke="#FFF7F3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M87.8 94.2H104.2" stroke="#FFF7F3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 94.2L89.2 104.2" stroke="#FFF7F3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M92 94.2L102.8 104.2" stroke="#FFF7F3" stroke-width="3" stroke-linecap="round"/>
+</svg>

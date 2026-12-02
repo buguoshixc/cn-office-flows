@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "applicant": "陈明",
+    "department": "华东解决方案部",
+    "period": "2026-11-23 至 2026-11-29",
+    "apply_date": "2026-12-02"
+  },
+  "items": [
+    {
+      "date": "2026-11-24",
+      "category": "差旅交通",
+      "description": "上海虹桥至杭州东高铁二等座往返车票（明远数科方案评审）",
+      "invoice_no": "24312000000881234501",
+      "tax_rate": 0.09,
+      "amount": 146.5,
+      "applicant": "陈明",
+      "notes": "电子客票"
+    },
+    {
+      "date": "2026-11-24",
+      "category": "差旅交通",
+      "description": "杭州东站至客户园区滴滴网约车交通费",
+      "invoice_no": "24332000000881234502",
+      "tax_rate": 0.03,
+      "amount": 48.0,
+      "applicant": "陈明",
+      "notes": "含行程单"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "住宿费",
+      "description": "杭州全季酒店滨江店住宿费（1晚）",
+      "invoice_no": "24332000000881234503",
+      "tax_rate": 0.06,
+      "amount_excl_tax": 641.51,
+      "tax_amount": 38.49,
+      "amount": 680.0,
+      "applicant": "陈明",
+      "notes": "增值税专用发票"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "餐饮招待",
+      "description": "客户项目组商务工作晚餐（明远数科联合联调）",
+      "invoice_no": "24332000000881234504",
+      "tax_rate": 0.06,
+      "amount": 528.0,
+      "applicant": "陈明",
+      "notes": "4人商务工作餐"
+    },
+    {
+      "date": "2026-11-26",
+      "category": "办公采购",
+      "description": "客户现场演示用A4打印纸及装订办公文具采购",
+      "invoice_no": "24312000000881234505",
+      "tax_rate": 0.13,
+      "amount": 113.0,
+      "applicant": "陈明",
+      "notes": "办公耗材"
+    },
+    {
+      "date": "2026-11-27",
+      "category": "通讯与软件服务",
+      "description": "POC演示环境临时云服务器与API测试资源费",
+      "invoice_no": "24312000000881234506",
+      "tax_rate": 0.06,
+      "amount": 318.0,
+      "applicant": "陈明",
+      "notes": "项目测试云资源"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "差旅交通",
+      "description": "重复提交测试：上海虹桥至杭州东高铁车票补录",
+      "invoice_no": "24312000000881234501",
+      "tax_rate": 0.09,
+      "amount": 146.5,
+      "applicant": "陈明",
+      "notes": "用于验证重复发票号预警"
+    }
+  ]
+}

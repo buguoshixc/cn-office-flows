@@ -1,0 +1,10 @@
+{
+  "name": "cn-office-flows",
+  "version": "1.0.0",
+  "description": "Standardized Chinese office workflows for GB/T 9704 official doc formatting, clause-level contract diffing, and weekly report plus Excel expense automation.",
+  "author": {
+    "name": "CN Office Flows Contributors"
+  },
+  "homepage": "https://github.com/buguoshixc/cn-office-flows",
+  "repository": "https://github.com/buguoshixc/cn-office-flows"
+}
